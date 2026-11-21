@@ -1,2 +1,3 @@
 # HITSZ
-This is an archive of my study materials, reports, templates and solutions.
+This is an archive of my study materials, reports and templates.
+
